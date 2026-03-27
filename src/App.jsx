@@ -1191,9 +1191,9 @@ function FooterSection({ data }) {
           As a {data.company.program} company, xTiles should explicitly use its international status and CETA-related procurement story to reduce Canadian buyer hesitation.
         </div>
         <div className="footer-actions">
-          <button onClick={() => window.print()} className="copy-button secondary">
+          <a href="/xTiles_Marketing_Audit_Report.pdf" download className="copy-button secondary" style={{ textDecoration: 'none', textAlign: 'center' }}>
             Download as PDF
-          </button>
+          </a>
           <a href={data.company.website} target="_blank" rel="noreferrer" className="footer-link">
             Visit website
           </a>
